@@ -8,6 +8,7 @@ import { LeadPopup } from "../components/LeadPopup";
 import { VideoModal } from "../components/VideoModal";
 import { ScrollObserver } from "../components/ScrollObserver";
 import { MobileActionBar } from "../components/MobileActionBar";
+import { GoogleAnalytics } from "../components/GoogleAnalytics";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -200,6 +201,7 @@ export default function RootLayout({
           <ScrollObserver />
           <MobileActionBar />
         </UIProvider>
+        <GoogleAnalytics />
       </body>
     </html>
   );

@@ -10,49 +10,49 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Static routes
   const staticRoutes: MetadataRoute.Sitemap = [
     {
-      url: `${baseUrl}`,
+      url: `${baseUrl}/`,
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 1.0,
     },
     {
-      url: `${baseUrl}/products`,
+      url: `${baseUrl}/products/`,
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/about`,
+      url: `${baseUrl}/about/`,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/contact`,
+      url: `${baseUrl}/contact/`,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/blog`,
+      url: `${baseUrl}/blog/`,
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/video`,
+      url: `${baseUrl}/video/`,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.7,
     },
     {
-      url: `${baseUrl}/privacy-policy`,
+      url: `${baseUrl}/privacy-policy/`,
       lastModified: new Date(),
       changeFrequency: "yearly",
       priority: 0.3,
     },
     {
-      url: `${baseUrl}/terms-and-conditions`,
+      url: `${baseUrl}/terms-and-conditions/`,
       lastModified: new Date(),
       changeFrequency: "yearly",
       priority: 0.3,
@@ -61,7 +61,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Product routes
   const productRoutes: MetadataRoute.Sitemap = productsData.map((p) => ({
-    url: `${baseUrl}/products/${p.filename.replace(".html", "")}`,
+    url: `${baseUrl}/products/${p.filename.replace(".html", "")}/`,
     lastModified: new Date(),
     changeFrequency: "monthly",
     priority: 0.9,
@@ -69,7 +69,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Blog routes
   const blogRoutes: MetadataRoute.Sitemap = blogsData.map((b) => ({
-    url: `${baseUrl}/blog/${b.slug}`,
+    url: `${baseUrl}/blog/${b.slug}/`,
     lastModified: new Date(b.date || Date.now()),
     changeFrequency: "monthly",
     priority: 0.7,

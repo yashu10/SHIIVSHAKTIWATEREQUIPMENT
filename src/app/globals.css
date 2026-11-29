@@ -9,7 +9,7 @@
     --accent: #2f5a9e;
     /* Vibrant accent for tech/manufacturing */
     --text-main: #2D3748;
-    --text-muted: #718096;
+    --text-muted: #5A6678;
     --bg-light: #F8FAFC;
     --white: #FFFFFF;
     --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
@@ -1397,16 +1397,16 @@ ul {
     max-width: 300px;
 }
 
-.footer-links h4,
-.footer-contact h4 {
+.footer-links h3,
+.footer-contact h3 {
     font-size: 1.2rem;
     margin-bottom: 20px;
     position: relative;
     padding-bottom: 10px;
 }
 
-.footer-links h4::after,
-.footer-contact h4::after {
+.footer-links h3::after,
+.footer-contact h3::after {
     content: '';
     position: absolute;
     bottom: 0;
@@ -2521,8 +2521,8 @@ ul {
     transform: translateY(-2px);
 }
 
-.footer-links h4,
-.footer-contact h4 {
+.footer-links h3,
+.footer-contact h3 {
     color: #FFF;
     font-size: 1.1rem;
     font-weight: 700;
@@ -4676,5 +4676,36 @@ body {
     #blog .blog-card {
         flex: 0 0 82%;
         scroll-snap-align: center;
+    }
+}
+
+/* ---- Image size attributes reserve space; CSS rules can still set any height ---- */
+:where(img) {
+    height: auto;
+}
+
+/* ---- Colour contrast (WCAG AA) ---- */
+.quote-band-eyebrow {
+    background: #c62828;
+}
+
+footer .footer-bottom,
+footer .footer-bottom p {
+    color: #94a3b8;
+}
+
+@media (max-width: 768px) {
+    .action-bar .quote {
+        background: #c62828;
+    }
+
+    .action-bar .wa {
+        background: #137a3d;
+    }
+
+    /* the outline button sits on the dark mobile menu */
+    .nav-wrapper .nav-cta.btn-outline {
+        color: #fff;
+        border-color: rgba(255, 255, 255, 0.75);
     }
 }

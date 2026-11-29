@@ -68,7 +68,7 @@ export function HomeHeroSlider() {
                 src={slide.img}
                 alt=""
                 width={1600}
-                height={1600}
+                height={625}
                 decoding="async"
                 fetchPriority={idx === 0 ? "high" : "auto"}
               />

@@ -96,7 +96,7 @@ export function HomeVideoCarousel() {
                   onClick={() => openVideoModal(`https://www.youtube.com/embed/${vid.id}`)}
                   style={{ cursor: "pointer" }}
                 >
-                  <img src={vid.thumb} alt={vid.title} className="video-thumb" loading="lazy" />
+                  <img src={vid.thumb} alt={vid.title} className="video-thumb" width={480} height={360} loading="lazy" />
                   <div className="play-btn"></div>
                 </div>
                 <h3 style={{ fontSize: "1rem", lineHeight: "1.4" }}>{vid.title}</h3>

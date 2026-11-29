@@ -32,6 +32,8 @@ export const Footer: React.FC = () => {
           <div className="footer-about">
             <img
               src="/assets/images/shiv_shakti_logo.webp"
+              width={480}
+              height={206}
               alt="Shiv Shakti Enterprise"
               className="footer-logo"
               style={{ maxHeight: "60px", width: "auto" }}
@@ -55,7 +57,7 @@ export const Footer: React.FC = () => {
 
           {/* Column 2 */}
           <div className="footer-links">
-            <h4>Quick Links</h4>
+            <h3>Quick Links</h3>
             <ul>
               <li><Link href="/">Home</Link></li>
               <li><Link href="/about">About Us</Link></li>
@@ -77,7 +79,7 @@ export const Footer: React.FC = () => {
 
           {/* Column 3 */}
           <div className="footer-links">
-            <h4>Our Products</h4>
+            <h3>Our Products</h3>
             <ul>
               <li><Link href="/products/water-filling-machine">WATER Filling Machine</Link></li>
               <li><Link href="/products/juice-filling-machine">Juice Filling Machine</Link></li>
@@ -91,7 +93,7 @@ export const Footer: React.FC = () => {
 
           {/* Column 4 */}
           <div className="footer-contact">
-            <h4>Quick Contact</h4>
+            <h3>Quick Contact</h3>
             <p className="contact-desc">
               If you have any questions or need help, feel free to contact with our team.
             </p>

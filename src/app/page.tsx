@@ -120,7 +120,7 @@ export default function Home() {
       <section className="about section-padding" id="about">
         <div className="container about-container">
           <div className="about-image animate-on-scroll">
-            <img src="/assets/images/prod_water_filling.webp" alt="Water Filling Equipment" loading="lazy" />
+            <img src="/assets/images/prod_water_filling.webp" alt="Water Filling Equipment" width={1024} height={1024} loading="lazy" />
             <div className="floating-badge">
               <span className="year">25+</span>
               <span className="text">
@@ -232,6 +232,8 @@ export default function Home() {
                     {/* Fallback pattern not easily achievable with simple img without client code, using next/image would be better but keeping simple img as requested to avoid UI changes */}
                     <img
                       src={imgPath}
+                      width={1024}
+                      height={1024}
                       alt={p.title}
                       loading="lazy"
                     />
@@ -305,6 +307,8 @@ export default function Home() {
                 <div className="blog-img-wrapper">
                   <img
                     src={blog.image}
+                    width={1024}
+                    height={1024}
                     alt={blog.title}
                     loading="lazy"
                   />
@@ -345,6 +349,8 @@ export default function Home() {
                     <div className="client-logo-inner">
                       <img
                         src={`/assets/images/clients/${logoNumber}.webp`}
+                        width={198}
+                        height={120}
                         alt={`Shiv Shakti Client Logo ${logoNumber}`}
                         loading="lazy"
                       />
@@ -419,7 +425,7 @@ export default function Home() {
 
             <div className="reach-map-content animate-on-scroll delay-1">
               <div className="map-floating-wrapper">
-                <img src="/assets/images/bg_world_map.webp" alt="Global Network Map" className="world-map-animated" loading="lazy" />
+                <img src="/assets/images/bg_world_map.webp" alt="Global Network Map" className="world-map-animated" width={1024} height={1024} loading="lazy" />
                 <div className="pulse-dot" style={{ top: "35%", left: "22%" }}></div>
                 <div className="pulse-dot" style={{ top: "45%", left: "48%" }}></div>
                 <div className="pulse-dot" style={{ top: "55%", left: "75%" }}></div>

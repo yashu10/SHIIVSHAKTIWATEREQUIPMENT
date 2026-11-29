@@ -1,5 +1,6 @@
 "use client";
 
+import { productSrcSet } from "../lib/responsiveImage";
 import { useState } from "react";
 import Link from "next/link";
 import { useUI } from "../context/UIContext";
@@ -67,14 +68,19 @@ export function ProductsListClient({ products, categories }: ProductsListClientP
             const slug = p.filename.replace(".html", "");
             const imgPath = `/assets/images/${p.image}`;
             return (
-              <div key={idx} className="product-card animate-on-scroll">
+              <div key={idx} className="product-card">
                 <div className="product-image">
                   <img
                     src={imgPath}
+                    srcSet={productSrcSet(imgPath)}
+                    sizes="(max-width: 768px) 90vw, 370px"
+                    decoding="async"
                     alt={p.title}
                     loading="lazy"
                     onError={(e) => {
-                      (e.target as HTMLImageElement).src = "/assets/images/prod_water_filling.webp";
+                      const img = e.target as HTMLImageElement;
+                    img.removeAttribute("srcset");
+                    img.src = "/assets/images/prod_water_filling.webp";
                     }}
                   />
                 </div>

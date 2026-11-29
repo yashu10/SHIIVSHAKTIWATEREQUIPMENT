@@ -31,6 +31,7 @@ export function HomeHeroSlider() {
 
   useEffect(() => {
     const timer = setInterval(() => {
+      if (document.hidden) return;
       setCurrentSlide((prev) => (prev + 1) % slides.length);
     }, 7000);
     return () => clearInterval(timer);

@@ -1,5 +1,6 @@
 "use client";
 
+import { productSrcSet } from "../lib/responsiveImage";
 import { useState } from "react";
 import Link from "next/link";
 
@@ -102,10 +103,15 @@ export function BlogListClient({ blogs, categories }: BlogListClientProps) {
               <div className="blog-img-wrapper">
                 <img
                   src={blog.image}
+                    srcSet={productSrcSet(blog.image)}
+                    sizes="(max-width: 768px) 80vw, 370px"
+                    decoding="async"
                   alt={blog.title}
                   loading="lazy"
                   onError={(e) => {
-                    (e.target as HTMLImageElement).src = "/assets/images/prod_water_filling.webp";
+                    const img = e.target as HTMLImageElement;
+                    img.removeAttribute("srcset");
+                    img.src = "/assets/images/prod_water_filling.webp";
                   }}
                 />
                 <div className="blog-date">{blog.date}</div>

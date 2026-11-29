@@ -52,7 +52,18 @@ export function HomeVideoCarousel() {
     },
   ];
 
+  const [onScreen, setOnScreen] = useState(false);
+
   useEffect(() => {
+    const track = videoTrackRef.current;
+    if (!track) return;
+    const io = new IntersectionObserver(([entry]) => setOnScreen(entry.isIntersecting));
+    io.observe(track.closest("section") ?? track);
+    return () => io.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!onScreen) return;
     const timer = setInterval(() => {
       setVideoIndex((prev) => {
         const visibleCards = typeof window !== "undefined" && window.innerWidth > 991 ? 3 : (window.innerWidth > 576 ? 2 : 1);
@@ -61,7 +72,7 @@ export function HomeVideoCarousel() {
       });
     }, 3500);
     return () => clearInterval(timer);
-  }, [videos.length]);
+  }, [videos.length, onScreen]);
 
   useEffect(() => {
     if (videoTrackRef.current) {

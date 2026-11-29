@@ -5,6 +5,7 @@ import { HomeHeroSlider } from "../components/HomeHeroSlider";
 import { HomeVideoCarousel } from "../components/HomeVideoCarousel";
 import { HomeFaqAccordion } from "../components/HomeFaqAccordion";
 import { HomeQuoteBand } from "../components/HomeQuoteBand";
+import { productSrcSet } from "../lib/responsiveImage";
 
 export default function Home() {
   const faqSchema = {
@@ -120,7 +121,7 @@ export default function Home() {
       <section className="about section-padding" id="about">
         <div className="container about-container">
           <div className="about-image animate-on-scroll">
-            <img src="/assets/images/prod_water_filling.webp" alt="Water Filling Equipment" width={1024} height={1024} loading="lazy" />
+            <img src="/assets/images/prod_water_filling.webp" srcSet={productSrcSet("/assets/images/prod_water_filling.webp")} sizes="(max-width: 768px) 90vw, 560px" alt="Water Filling Equipment" width={1024} height={1024} loading="lazy" />
             <div className="floating-badge">
               <span className="year">25+</span>
               <span className="text">
@@ -232,6 +233,9 @@ export default function Home() {
                     {/* Fallback pattern not easily achievable with simple img without client code, using next/image would be better but keeping simple img as requested to avoid UI changes */}
                     <img
                       src={imgPath}
+                      srcSet={productSrcSet(imgPath)}
+                      sizes="(max-width: 768px) 45vw, 370px"
+                      decoding="async"
                       width={1024}
                       height={1024}
                       alt={p.title}
@@ -307,6 +311,9 @@ export default function Home() {
                 <div className="blog-img-wrapper">
                   <img
                     src={blog.image}
+                    srcSet={productSrcSet(blog.image)}
+                    sizes="(max-width: 768px) 80vw, 370px"
+                    decoding="async"
                     width={1024}
                     height={1024}
                     alt={blog.title}

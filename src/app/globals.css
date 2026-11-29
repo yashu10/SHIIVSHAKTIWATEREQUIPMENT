@@ -4440,3 +4440,241 @@ body {
         font-size: 0.9rem !important;
     }
 }
+
+/* ================== Hero: stop the two slides' text showing on top of each other ================== */
+.slide .slide-content {
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+.slide.active .slide-content {
+    opacity: 1;
+    transition: opacity 0.6s ease 0.45s;
+}
+
+/* ================== Quote band (home) ================== */
+.quote-band {
+    background: linear-gradient(120deg, #0b2145 0%, var(--primary-dark) 55%, var(--primary) 100%);
+    color: #fff;
+    padding: 70px 0;
+}
+
+.quote-band-inner {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 48px;
+    align-items: center;
+}
+
+.quote-band-eyebrow {
+    display: inline-block;
+    background: #e53935;
+    border-radius: 30px;
+    padding: 6px 16px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.quote-band h2 {
+    color: #fff;
+    font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.quote-band p {
+    color: #d5e3fa;
+    max-width: 560px;
+    margin-bottom: 26px;
+}
+
+.quote-band-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.quote-band-primary {
+    background: #fff;
+    color: var(--primary-dark);
+}
+
+.quote-band-ghost {
+    background: transparent;
+    color: #fff;
+    border: 2px solid rgba(255, 255, 255, 0.6);
+}
+
+.quote-band-ghost:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.quote-band ul {
+    list-style: none;
+    display: grid;
+    gap: 14px;
+}
+
+.quote-band li {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 12px;
+    padding: 16px 18px;
+    font-weight: 500;
+}
+
+.quote-band li i {
+    color: #9cc3ff;
+}
+
+/* ================== Phone: bottom action bar ================== */
+.action-bar {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .action-bar {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1.25fr;
+        gap: 8px;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 990;
+        background: #fff;
+        padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+        box-shadow: 0 -6px 24px rgba(11, 33, 69, 0.16);
+    }
+
+    .action-bar a,
+    .action-bar button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        min-height: 46px;
+        border: 0;
+        border-radius: 10px;
+        font: 600 0.9rem var(--font-body, inherit);
+        background: #eaf1fb;
+        color: var(--primary-dark);
+        cursor: pointer;
+    }
+
+    .action-bar .wa {
+        background: #1fa855;
+        color: #fff;
+    }
+
+    .action-bar .quote {
+        background: #e53935;
+        color: #fff;
+    }
+
+    /* the bar replaces the floating WhatsApp button on phones */
+    .float-whatsapp {
+        display: none !important;
+    }
+
+    .float-scroll-top {
+        bottom: 84px !important;
+    }
+
+    body {
+        padding-bottom: 66px;
+    }
+
+    .quote-band {
+        padding: 48px 0;
+    }
+
+    .quote-band-inner {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .quote-band-actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* ---- shorter home page: two-up cards instead of one very long column ---- */
+    #products .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    #products .product-info {
+        padding: 12px;
+    }
+
+    #products .product-info h3 {
+        font-size: 0.92rem;
+        line-height: 1.3;
+        margin-bottom: 8px;
+    }
+
+    #products .product-info p {
+        display: none;
+    }
+
+    #products .product-info .read-more {
+        font-size: 0.82rem;
+    }
+
+    #products .product-image {
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+
+    #why-us .why-us-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    #why-us .why-card {
+        padding: 18px 12px;
+    }
+
+    #why-us .why-card h3 {
+        font-size: 0.98rem;
+    }
+
+    #why-us .why-card p {
+        font-size: 0.8rem;
+        line-height: 1.5;
+        display: -webkit-box;
+        -webkit-line-clamp: 5;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    /* latest articles: swipe sideways */
+    #blog .blog-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 14px;
+        padding-bottom: 12px;
+        margin: 0 -20px;
+        padding-left: 20px;
+        padding-right: 20px;
+        scrollbar-width: none;
+    }
+
+    #blog .blog-grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    #blog .blog-card {
+        flex: 0 0 82%;
+        scroll-snap-align: center;
+    }
+}

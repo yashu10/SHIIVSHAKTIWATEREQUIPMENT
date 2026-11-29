@@ -4,6 +4,7 @@ import blogsData from "../data/blogs.json";
 import { HomeHeroSlider } from "../components/HomeHeroSlider";
 import { HomeVideoCarousel } from "../components/HomeVideoCarousel";
 import { HomeFaqAccordion } from "../components/HomeFaqAccordion";
+import { HomeQuoteBand } from "../components/HomeQuoteBand";
 
 export default function Home() {
   const faqSchema = {
@@ -253,6 +254,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <HomeQuoteBand />
 
       {/* Industries We Serve Section */}
       <section className="industries section-padding" id="industries">

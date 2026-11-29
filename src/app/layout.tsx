@@ -7,6 +7,7 @@ import { Footer } from "../components/Footer";
 import { LeadPopup } from "../components/LeadPopup";
 import { VideoModal } from "../components/VideoModal";
 import { ScrollObserver } from "../components/ScrollObserver";
+import { MobileActionBar } from "../components/MobileActionBar";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -197,6 +198,7 @@ export default function RootLayout({
           <LeadPopup />
           <VideoModal />
           <ScrollObserver />
+          <MobileActionBar />
         </UIProvider>
       </body>
     </html>

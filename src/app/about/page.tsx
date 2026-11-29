@@ -117,7 +117,7 @@ export default function About() {
           <div className="founder-section animate-on-scroll">
             <div className="founder-photo">
               <img
-                src="/assets/images/pradip_patel.webp"
+                src="/assets/images/pradip_patel_blue.webp"
                 alt="Mr. Pradip Patel, Founder of SHIIV SHAKTI WATER EQUIPMENT PVT. LTD."
                 width={640}
                 height={800}
@@ -152,7 +152,7 @@ export default function About() {
           <div className="founder-section founder-reverse animate-on-scroll">
             <div className="founder-photo">
               <img
-                src="/assets/images/sonal_patel.webp"
+                src="/assets/images/sonal_patel_blue.webp"
                 alt="Mrs. Sonal Patel, Co-Founder of SHIIV SHAKTI WATER EQUIPMENT PVT. LTD."
                 width={640}
                 height={800}

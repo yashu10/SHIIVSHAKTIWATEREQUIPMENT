@@ -191,7 +191,8 @@ export default function ExportPage() {
                   </h3>
                   {m.capacity && (
                     <p>
-                      <b>{m.capacity.k}:</b> {m.capacity.v}
+                      <b className={styles.capLabel}>{m.capacity.k}: </b>
+                      {m.capacity.v}
                     </p>
                   )}
                   <a href="#enquiry" data-machine={m.title} className={styles.quoteLink}>

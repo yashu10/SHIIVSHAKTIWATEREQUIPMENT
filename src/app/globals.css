@@ -4591,3 +4591,10 @@ footer .footer-bottom p {
         scroll-behavior: auto !important;
     }
 }
+
+/* Phones: no scroll-to-top button, it covered page content (the bottom action bar stays) */
+@media (max-width: 768px) {
+    .float-scroll-top {
+        display: none !important; /* the button sets display:flex inline */
+    }
+}

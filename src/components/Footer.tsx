@@ -62,6 +62,7 @@ export const Footer: React.FC = () => {
               <li><Link href="/">Home</Link></li>
               <li><Link href="/about">About Us</Link></li>
               <li><Link href="/#certificate">Certificate</Link></li>
+              <li><Link href="/export">Export</Link></li>
               <li><Link href="/video">Video</Link></li>
               <li>
                 <button

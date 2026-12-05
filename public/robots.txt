@@ -1,0 +1,11 @@
+# Content Signals (https://contentsignals.org): how content from this site may be used.
+# search   = show it in search results
+# ai-input = use it to answer a user's question in an AI assistant
+# ai-train = use it to train AI models
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /api/
+Allow: /api/mcp/
+
+Sitemap: https://www.shivshaktiwaterequipment.com/sitemap.xml

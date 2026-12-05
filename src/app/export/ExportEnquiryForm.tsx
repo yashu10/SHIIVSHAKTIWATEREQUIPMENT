@@ -76,7 +76,15 @@ export default function ExportEnquiryForm({ machines }: { machines: string[] }) 
   };
 
   return (
-    <form className={styles.form} onSubmit={submit}>
+    <form
+      className={styles.form}
+      onSubmit={submit}
+      // WebMCP declarative tool: an agent may fill this in, the visitor still presses submit
+      {...{
+        toolname: "export_enquiry",
+        tooldescription: "Fill in an export quotation enquiry for bottling machinery. The visitor reviews and submits it.",
+      }}
+    >
       <div className={styles.formGrid}>
         <label>
           Your name *

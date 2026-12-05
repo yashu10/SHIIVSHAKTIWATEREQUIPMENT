@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "name": "shiv-shakti-water-equipment",
+  "description": "Read-only information about SHIIV SHAKTI WATER EQUIPMENT's bottling, filling, R.O. and packaging machinery.",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "shiv-shakti-water-equipment",
+    "title": "SHIIV SHAKTI WATER EQUIPMENT PVT. LTD.",
+    "version": "1.0.0"
+  },
+  "endpoint": "https://www.shivshaktiwaterequipment.com/api/mcp/",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://www.shivshaktiwaterequipment.com/api/mcp/"
+  },
+  "capabilities": {
+    "tools": { "listChanged": false }
+  },
+  "tools": ["search_machines", "get_machine", "get_contact_details"]
+}

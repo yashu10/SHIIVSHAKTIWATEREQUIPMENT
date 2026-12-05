@@ -9,6 +9,7 @@ import { VideoModal } from "../components/VideoModal";
 import { ScrollObserver } from "../components/ScrollObserver";
 import { MobileActionBar } from "../components/MobileActionBar";
 import { GoogleAnalytics } from "../components/GoogleAnalytics";
+import { WebMcpTools } from "../components/WebMcpTools";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -200,6 +201,7 @@ export default function RootLayout({
           <VideoModal />
           <ScrollObserver />
           <MobileActionBar />
+          <WebMcpTools />
         </UIProvider>
         <GoogleAnalytics />
       </body>
